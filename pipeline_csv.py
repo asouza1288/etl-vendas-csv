@@ -18,4 +18,4 @@ with open("vendas_tratadas.csv", mode="w", newline="", encoding="utf-8") as arqu
         data = linha[2].strip()
         escritor.writerow([cliente, valor, data])
 
-print("Arquivo vendas_tratadas.csv gerado com sucesso!")
+print("Pipeline concluído! Arquivo vendas_tratadas.csv gerado com sucesso.")
