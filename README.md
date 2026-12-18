@@ -1,5 +1,4 @@
 # Pipeline ETL de Vendas (CSV)
-Projeto prático em Python para leitura, limpeza e geração de arquivos CSV tratados.
 Pipeline simples desenvolvido em Python para praticar os conceitos fundamentais de Extração, Transformação e Carga (ETL) utilizando arquivos locais.
 
 O que este projeto faz
